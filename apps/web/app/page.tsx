@@ -39,17 +39,17 @@ export default function Home() {
         }}
       >
         <h2
-          style={{
-            textAlign: "center",
-            marginBottom: 24,
-            fontWeight: 700,
-            fontSize: 28,
-            color: "#2563eb",
-            letterSpacing: 1,
-          }}
+          // style={{
+          //   textAlign: "center",
+          //   marginBottom: 24,
+          //   fontWeight: 700,
+          //   fontSize: 28,
+          //   color: "#2563eb",
+          //   letterSpacing: 1,
+          // }}
           className="text-2xl font-bold text-red-500"
         >
-          Simple Chat App
+          Simple Chat App 2
         </h2>
         <div
           style={{
